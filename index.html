@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎂 Happy Birthday · Nwachukwu Clinton Chimaraoke</title>
+  <!-- Fonts & icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(145deg, #0b1a2e 0%, #1b3b4f 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* ---------- card container ---------- */
+    .card {
+      max-width: 780px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: 60px 60px 40px 40px;
+      padding: 35px 30px 45px;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6), 0 0 0 2px rgba(255, 215, 0, 0.15);
+      border: 1px solid rgba(255, 215, 0, 0.2);
+      text-align: center;
+      position: relative;
+      z-index: 10;
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.01);
+      box-shadow: 0 40px 80px rgba(0, 0, 0, 0.8);
+    }
+
+    /* ---------- image + name ---------- */
+    .profile {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .avatar-frame {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #f9d423, #ff4e50);
+      padding: 6px;
+      box-shadow: 0 0 30px rgba(255, 200, 0, 0.5);
+      animation: glowPulse 2.5s infinite alternate;
+      margin-bottom: 12px;
+    }
+
+    .avatar-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #0b1a2e;
+      display: block;
+    }
+
+    @keyframes glowPulse {
+      0% { box-shadow: 0 0 20px #f9d423; }
+      100% { box-shadow: 0 0 60px #ff4e50, 0 0 100px #f9d423; }
+    }
+
+    .name {
+      font-size: 2.8rem;
+      font-weight: 700;
+      background: linear-gradient(to right, #f9d423, #ffb347, #ff6b6b);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: 2px;
+      text-shadow: 0 0 20px rgba(255, 200, 0, 0.3);
+      margin-top: 4px;
+    }
+
+    .badge-male {
+      background: #1e3c4f;
+      padding: 6px 20px;
+      border-radius: 40px;
+      font-weight: 600;
+      color: #f9d423;
+      font-size: 1rem;
+      border: 1px solid #f9d423;
+      box-shadow: inset 0 0 8px rgba(249, 212, 35, 0.3);
+      letter-spacing: 1px;
+      display: inline-block;
+      margin-bottom: 5px;
+    }
+
+    .message {
+      font-size: 1.3rem;
+      color: #e0eef7;
+      font-weight: 400;
+      background: rgba(0, 0, 0, 0.25);
+      padding: 15px 20px;
+      border-radius: 60px;
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(255, 215, 0, 0.2);
+      margin: 15px 0 20px;
+      line-height: 1.5;
+    }
+
+    .message i {
+      color: #f9d423;
+      margin: 0 4px;
+    }
+
+    /* ---------- flowers & animations (unique) ---------- */
+    .flower-row {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin: 30px 0 10px;
+    }
+
+    .flower {
+      font-size: 2.8rem;
+      filter: drop-shadow(0 8px 12px rgba(0, 0, 0, 0.4));
+      transition: all 0.3s;
+      animation: floatFlower 4s infinite alternate ease-in-out;
+    }
+
+    .flower:nth-child(2) { animation-delay: 0.6s; }
+    .flower:nth-child(3) { animation-delay: 1.2s; }
+    .flower:nth-child(4) { animation-delay: 0.3s; }
+    .flower:nth-child(5) { animation-delay: 0.9s; }
+
+    @keyframes floatFlower {
+      0% { transform: translateY(0px) rotate(0deg) scale(1); }
+      100% { transform: translateY(-20px) rotate(8deg) scale(1.1); }
+    }
+
+    /* ---------- buttons / confetti trigger ---------- */
+    .action-btn {
+      background: linear-gradient(135deg, #f9d423, #f7971e);
+      border: none;
+      padding: 14px 34px;
+      border-radius: 80px;
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: #0b1a2e;
+      cursor: pointer;
+      box-shadow: 0 8px 0 #a55d1a, 0 10px 30px rgba(255, 215, 0, 0.3);
+      transition: all 0.08s linear;
+      margin: 12px 0 5px;
+      letter-spacing: 1px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .action-btn:active {
+      transform: translateY(6px);
+      box-shadow: 0 2px 0 #a55d1a;
+    }
+
+    .action-btn i {
+      font-size: 1.6rem;
+    }
+
+    /* ---------- butterflies (unique) ---------- */
+    .butterfly-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 999;
+      overflow: hidden;
+    }
+
+    .butterfly {
+      position: absolute;
+      font-size: 2.2rem;
+      animation: flyButterfly linear infinite;
+      filter: drop-shadow(0 0 6px #f9d423);
+    }
+
+    @keyframes flyButterfly {
+      0% { transform: translate(0, 0) rotate(0deg) scale(0.6); opacity: 0.7; }
+      25% { transform: translate(120px, -90px) rotate(20deg) scale(1); }
+      50% { transform: translate(240px, 20px) rotate(-10deg) scale(0.9); }
+      75% { transform: translate(360px, -70px) rotate(15deg) scale(1.1); }
+      100% { transform: translate(500px, 0px) rotate(0deg) scale(0.7); opacity: 0.3; }
+    }
+
+    /* ---------- fireworks canvas ---------- */
+    #fireworks-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    /* ---------- responsive ---------- */
+    @media (max-width: 600px) {
+      .card { padding: 25px 16px; border-radius: 40px; }
+      .name { font-size: 2.2rem; }
+      .avatar-frame { width: 120px; height: 120px; }
+      .flower { font-size: 2.2rem; }
+      .message { font-size: 1rem; padding: 12px 16px; }
+      .action-btn { padding: 12px 24px; font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- fireworks canvas -->
+  <canvas id="fireworks-canvas"></canvas>
+
+  <!-- butterflies (unique flying objects) -->
+  <div class="butterfly-container" id="butterflyContainer"></div>
+
+  <!-- MAIN CARD -->
+  <div class="card">
+    <div class="profile">
+      <div class="avatar-frame">
+        <!-- male student image (placeholder – replace src with actual image) -->
+        <img src="IMG-20260701-WA0087.jpg" alt="Male student" />
+      </div>
+      <span class="badge-male"><i class="fas fa-mars"></i> · JavaScript Class A</span>
+      <div class="name">Nwachukwu Clinton Chimaraoke</div>
+    </div>
+
+    <div class="message">
+      <i class="fas fa-star"></i> Happy Birthday, Nwachukwu Clinton Chimaraoke! <i class="fas fa-star"></i><br />
+      <span style="font-size: 0.9rem; opacity: 0.8;">Wishing you a day full of code &amp; magic ✨</span>
+    </div>
+
+    <!-- flowers (unique set) -->
+    <div class="flower-row">
+      <span class="flower">🌻</span>
+      <span class="flower">🌺</span>
+      <span class="flower">🌷</span>
+      <span class="flower">🌸</span>
+      <span class="flower">🌼</span>
+    </div>
+
+    <button class="action-btn" id="confettiBtn"><i class="fas fa-birthday-cake"></i> Pop confetti!</button>
+    <div style="margin-top: 8px; color: #b0d0e0; font-size: 0.8rem;">click for extra sparkles 🎉</div>
+  </div>
+
+  <script>
+    (function() {
+      "use strict";
+
+      // -------------------- FIREWORKS (canvas) --------------------
+      const canvas = document.getElementById('fireworks-canvas');
+      const ctx = canvas.getContext('2d');
+      let width, height;
+
+      function resizeCanvas() {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width;
+        canvas.height = height;
+      }
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+
+      class Particle {
+        constructor(x, y, color) {
+          this.x = x;
+          this.y = y;
+          this.color = color;
+          const angle = Math.random() * 2 * Math.PI;
+          const speed = Math.random() * 6 + 2;
+          this.vx = Math.cos(angle) * speed;
+          this.vy = Math.sin(angle) * speed - 1.5;
+          this.alpha = 1;
+          this.decay = 0.015 + Math.random() * 0.02;
+          this.size = Math.random() * 5 + 3;
+          this.gravity = 0.06;
+        }
+        update() {
+          this.vx *= 0.99;
+          this.vy += this.gravity;
+          this.x += this.vx;
+          this.y += this.vy;
+          this.alpha -= this.decay;
+          this.size *= 0.995;
+        }
+        draw(ctx) {
+          ctx.save();
+          ctx.globalAlpha = this.alpha;
+          ctx.fillStyle = this.color;
+          ctx.shadowColor = this.color;
+          ctx.shadowBlur = 14;
+          ctx.beginPath();
+          ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+      }
+
+      let particles = [];
+
+      function createBurst(x, y) {
+        const colors = ['#ffd700', '#ff6b6b', '#ffb347', '#4ecdc4', '#ffe66d', '#ff4e50', '#f9d423'];
+        for (let i = 0; i < 70; i++) {
+          const color = colors[Math.floor(Math.random() * colors.length)];
+          particles.push(new Particle(x, y, color));
+        }
+      }
+
+      function animateFireworks() {
+        ctx.clearRect(0, 0, width, height);
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.update();
+          p.draw(ctx);
+          if (p.alpha <= 0.02 || p.size < 0.3) {
+            particles.splice(i, 1);
+          }
+        }
+        requestAnimationFrame(animateFireworks);
+      }
+      animateFireworks();
+
+      // random bursts every 2–4 seconds
+      setInterval(() => {
+        const x = Math.random() * width * 0.6 + width * 0.2;
+        const y = Math.random() * height * 0.5 + height * 0.1;
+        createBurst(x, y);
+      }, 2800);
+
+      // extra burst on button click
+      document.getElementById('confettiBtn').addEventListener('click', function(e) {
+        const rect = this.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + rect.height / 2;
+        for (let i = 0; i < 8; i++) {
+          setTimeout(() => {
+            createBurst(cx + (Math.random() - 0.5) * 100, cy + (Math.random() - 0.5) * 100);
+          }, i * 60);
+        }
+      });
+
+      // -------------------- BUTTERFLIES (unique) --------------------
+      const butterflyContainer = document.getElementById('butterflyContainer');
+      const butterflyEmojis = ['🦋', '🦋', '🦋', '🦋', '🦋'];
+      function spawnButterfly() {
+        const el = document.createElement('div');
+        el.className = 'butterfly';
+        el.textContent = butterflyEmojis[Math.floor(Math.random() * butterflyEmojis.length)];
+        const startX = -80 - Math.random() * 100;
+        const startY = Math.random() * window.innerHeight * 0.8 + 40;
+        el.style.left = startX + 'px';
+        el.style.top = startY + 'px';
+        const duration = 12 + Math.random() * 18;
+        const distance = window.innerWidth + 200;
+        el.style.animationDuration = duration + 's';
+        // randomize path slightly
+        const keyframes = [
+          { transform: `translate(0, 0) rotate(0deg) scale(0.6)`, opacity: 0.7 },
+          { transform: `translate(${distance * 0.3}px, ${-50 - Math.random() * 80}px) rotate(${10 + Math.random() * 20}deg) scale(1)`, opacity: 1 },
+          { transform: `translate(${distance * 0.6}px, ${30 + Math.random() * 60}px) rotate(${-10 - Math.random() * 20}deg) scale(0.9)`, opacity: 0.9 },
+          { transform: `translate(${distance * 0.9}px, ${-40 - Math.random() * 60}px) rotate(${5 + Math.random() * 20}deg) scale(1.1)`, opacity: 0.8 },
+          { transform: `translate(${distance}px, 0px) rotate(0deg) scale(0.6)`, opacity: 0.3 }
+        ];
+        el.animate(keyframes, {
+          duration: duration * 1000,
+          iterations: 1,
+          easing: 'linear',
+          fill: 'forwards'
+        });
+        butterflyContainer.appendChild(el);
+        setTimeout(() => el.remove(), duration * 1000 + 200);
+      }
+
+      // spawn butterflies every 2.2 - 4 sec
+      setInterval(() => {
+        const count = 1 + Math.floor(Math.random() * 2);
+        for (let i = 0; i < count; i++) {
+          setTimeout(spawnButterfly, i * 300);
+        }
+      }, 2800);
+
+      // initial butterflies
+      for (let i = 0; i < 5; i++) {
+        setTimeout(spawnButterfly, i * 400);
+      }
+
+      // extra flowers: click on any flower makes it pop
+      document.querySelectorAll('.flower').forEach((el, idx) => {
+        el.addEventListener('click', function(e) {
+          this.style.transform = 'scale(1.8) rotate(30deg)';
+          this.style.transition = '0.2s';
+          setTimeout(() => {
+            this.style.transform = '';
+          }, 300);
+          // burst near flower
+          const rect = this.getBoundingClientRect();
+          createBurst(rect.left + rect.width/2, rect.top + rect.height/2);
+        });
+      });
+
+      console.log('🎂 Happy Birthday Ethan! (male student)');
+    })();
+  </script>
+</body>
+</html>
